@@ -1,13 +1,12 @@
 Welcome to the trec-car-release wiki!
 
-Using softlinks:
-ln -s # soft links
 
 First things first.
 
 clone media-wiki-annotate and trec-car-release
 
-1. Media-wiki-annotate (this is the set of tool that need to be updated):
+
+**1. Media-wiki-annotate** (this is the set of tool that need to be updated):
 
 Everytime:
 
@@ -19,7 +18,7 @@ cabal update
 cabal new-build all
 ./mk-cabal-bin.sh
 
-2. Next step: download a Wikipedia DUMP
+**2. Next step: download a Wikipedia DUMP**
 
 Then go into your trec-car-release folder
 
@@ -36,7 +35,7 @@ go into screen
 
 make download
 
-3. Setup the tools for the specific dump
+**3. Setup the tools for the specific dump**
 
 go into folder where you downloaded file (in dump -> language ->)
 
@@ -48,7 +47,7 @@ add embeddings:
 example:
 ~/work/resources/MultiLingual-Embeddings/IT/wiki.it.vec
 
-4. Produce the .cbor files
+**4. Produce the .cbor files**
 
 read the run instructions, then:
 
@@ -56,7 +55,7 @@ do raw
 
 then all (learn how to modify it and remove the filters on size)
 
-5. Create an index
+**5. Create an index**
 
 set the bin, for example:
 
